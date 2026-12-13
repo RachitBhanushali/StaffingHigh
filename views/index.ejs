@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staffinghigh | Staffing and Payroll Services</title>
+  <meta name="description" content="Explore Staffinghigh recruitment, payroll management, and HR consulting services.">
+  <meta name="theme-color" content="#263d35">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="brand">Staffinghigh</h1>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a class="nav-cta" href="#how-it-works">How it works</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Staffing · Payroll · People</p>
+        <h2>Good people.<br>Stronger workplaces.</h2>
+        <p>Thoughtful staffing and dependable workforce support, bringing recruitment, payroll, and people management together.</p>
+        <a class="button" href="#services">Explore our services <span aria-hidden="true">&nbsp; →</span></a>
+      </div>
+    </section>
+
+    <section class="content-section" id="services">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">What we offer</p>
+          <h2>Services built around people</h2>
+        </div>
+        <p>Explore the services available through Staffinghigh and find the support that fits your business needs.</p>
+      </div>
+
+      <div class="services">
+        <% services.forEach(service => { %>
+          <article class="service-card">
+            <h3><%= service.name %></h3>
+            <p><%= service.description %></p>
+            <p>Price: ₹<%= (service.price_paise / 100).toFixed(2) %></p>
+            <p>GST: <%= service.gst_rate %>%</p>
+          </article>
+        <% }) %>
+      </div>
+    </section>
+
+    <section class="process-section" id="how-it-works">
+      <div class="process-inner">
+        <p class="eyebrow">A simple approach</p>
+        <h2>Clear steps. Less complexity.</h2>
+        <p class="process-intro">The service journey is designed to be straightforward.</p>
+        <div class="process-grid">
+          <article class="process-step">
+            <span class="step-number">01 / EXPLORE</span>
+            <h3>Choose a service</h3>
+            <p>Review the available staffing and workforce services.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-number">02 / ORDER</span>
+            <h3>Build your order</h3>
+            <p>Add the service you need to your cart and proceed with an order.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-number">03 / INVOICE</span>
+            <h3>Receive your invoice</h3>
+            <p>Order billing includes the applicable GST details in the invoice.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Staffinghigh. All rights reserved.</p>
+  </footer>
+</body>
+</html>
