@@ -83,7 +83,9 @@ Main database tables:
 - **invoices:** Stores invoice numbers, taxable amounts, and tax details.
 - **refunds:** Stores refund amounts, reasons, and statuses.
 
-See [ER-Diagram.png](ER-Diagram.png) for the database relationship diagram.
+### Entity Relationship Diagram
+
+![StaffingHigh ER Diagram](ER-Diagram.png)
 
 ## Installation and Setup
 
@@ -234,6 +236,12 @@ Test coverage includes:
 - Order state transitions
 - Cancellation
 - Partial refunds and refund-limit validation
+
+## Test Results
+
+The backend test suite was executed successfully using Vitest.
+
+![StaffingHigh Test Results](screenshots/test-results.png)
 
 ## Project Deliverables
 
